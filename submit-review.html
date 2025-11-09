@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit a Review</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Review Hub</h1>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Reviews</a></li>
+            <li><a href="#">Submit</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h2>Submit a Review</h2>
+    <form action="#" method="post">
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="category">Category:</label>
+        <select id="category" name="category">
+            <option value="technology">Technology</option>
+            <option value="entertainment">Entertainment</option>
+            <option value="products">Products</option>
+            <option value="services">Services</option>
+        </select>
+
+        <label for="item">Item Name:</label>
+        <input type="text" id="item" name="item" required>
+
+        <label for="review">Review:</label>
+        <textarea id="review" name="review" rows="5" required></textarea>
+
+        <button type="submit">Submit Review</button>
+    </form>
+</main>
+
+<footer>
+    &copy; 2025 Review Hub. All rights reserved.
+</footer>
+
+</body>
+</html>

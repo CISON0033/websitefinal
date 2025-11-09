@@ -1,0 +1,126 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(90deg, #ff4d4d, #ff1a1a);
+    color: white;
+    padding: 1em 2em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    animation: gradientFade 2s ease forwards;
+}
+
+@keyframes gradientFade {
+    0% {
+        background: linear-gradient(90deg, #ffcccc, #ff9999);
+    }
+    100% {
+        background: linear-gradient(90deg, #ff4d4d, #ff1a1a);
+    }
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5em;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    position: relative;
+    transition: transform 0.3s ease, color 0.3s ease;
+    opacity: 0;
+    animation: navFadeIn 0.5s ease forwards;
+}
+
+nav a:nth-child(1) {
+    animation-delay: 2s;
+}
+nav a:nth-child(2) {
+    animation-delay: 2.2s;
+}
+nav a:nth-child(3) {
+    animation-delay: 2.4s;
+}
+nav a:nth-child(4) {
+    animation-delay: 2.6s;
+}
+
+@keyframes navFadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+nav a::after {
+    content: "";
+    display: block;
+    height: 2px;
+    width: 0;
+    background: white;
+    transition: width 0.3s ease;
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+}
+
+nav a:hover {
+    transform: scale(1.2);
+    color: #ffe6e6;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+main {
+    padding: 2em;
+    max-width: 1200px;
+    margin: auto;
+}
+
+footer {
+    background-color: #eee;
+    text-align: center;
+    padding: 1em;
+    margin-top: 2em;
+    font-size: 0.9em;
+    color: #555;
+}
+
+form label {
+    display: block;
+    margin-top: 1em;
+    font-weight: bold;
+}
+
+form input, form select, form textarea {
+    width: 100%;
+    padding: 0.75em;
+    margin-top: 0.5em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form input:focus, form select:focus, form textarea:focus {
+    border-color: #ff4d4d;
+    box-shadow: 0 0 5px rgba(255, 77, 77, 0.5);
+    outline: none;
+}
